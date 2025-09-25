@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ID Card</title>
+    <style>
+        /* --- General Body Style --- */
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #f0f2f5;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        /* --- ID Card Container --- */
+        .id-card {
+            width: 350px;
+            background: #ffffff;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            padding: 25px;
+            text-align: center;
+            border-top: 10px solid #0056b3; /* Professional blue accent */
+        }
+
+        /* --- Profile Picture --- */
+        .profile-pic {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%; /* Makes the image circular */
+            object-fit: cover;
+            border: 5px solid #e9ecef;
+            margin-bottom: 15px;
+        }
+
+        /* --- Name and Title --- */
+        .name {
+            font-size: 1.8em;
+            font-weight: 600;
+            color: #333;
+            margin: 0;
+        }
+
+        .title {
+            font-size: 1.1em;
+            font-weight: 500;
+            color: #007bff;
+            margin: 5px 0 20px 0;
+        }
+
+        /* --- Details Section --- */
+        .details {
+            text-align: left;
+            margin-top: 25px;
+            border-top: 1px solid #eee;
+            padding-top: 20px;
+        }
+
+        .detail-item {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 12px;
+            font-size: 0.95em;
+        }
+
+        .detail-item strong {
+            color: #555;
+        }
+
+        .detail-item span {
+            color: #222;
+            font-weight: 500;
+        }
+
+        /* --- Footer / Barcode --- */
+        .barcode {
+            width: 100%;
+            height: 50px;
+            margin-top: 25px;
+            background-image: url('https://barcode.tec-it.com/barcode.ashx?data=123456789012&code=Code128&dpi=96');
+            background-size: contain;
+            background-repeat: no-repeat;
+            background-position: center;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="id-card">
+        
+        <img src="https://via.placeholder.com/150" alt="Profile Picture" class="profile-pic">
+        
+        <h1 class="name">ANKIT KUMAR</h1>
+        <p class="title">Software Developer</p>
+        
+        <div class="details">
+            <div class="detail-item">
+                <strong>ID NO:</strong>
+                <span>EMP-1025</span>
+            </div>
+            <div class="detail-item">
+                <strong>EMAIL:</strong>
+                <span>ankit.k@example.com</span>
+            </div>
+            <div class="detail-item">
+                <strong>JOIN DATE:</strong>
+                <span>01-JUL-2024</span>
+            </div>
+             <div class="detail-item">
+                <strong>EXPIRES:</strong>
+                <span>30-JUN-2026</span>
+            </div>
+        </div>
+
+        <div class="barcode"></div>
+
+    </div>
+
+</body>
+</html>
